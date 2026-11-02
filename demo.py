@@ -31,4 +31,18 @@
 # multipal charcter is "" 
 # ex. is name= "mayank pathar"
 
+# string methods
+name ="mayank pathar"
+grade='A'
 
+# print(name.upper()) orignal string not efet
+
+# find
+# print(name.find("pa")) return index <=>position
+# print(name.find('x')) not string avelebl return -1
+
+# replace
+# print(name.replace("mayank pathar","jatin chauhan"))
+
+# check for presence
+# print('x' in name) presence to string yes true and no false
