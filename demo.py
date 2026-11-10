@@ -46,3 +46,4 @@ grade='A'
 
 # check for presence
 # print('x' in name) presence to string yes true and no false
+
